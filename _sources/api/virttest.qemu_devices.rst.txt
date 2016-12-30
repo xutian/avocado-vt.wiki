@@ -1,0 +1,46 @@
+virttest.qemu_devices package
+=============================
+
+Submodules
+----------
+
+virttest.qemu_devices.qbuses module
+-----------------------------------
+
+.. automodule:: virttest.qemu_devices.qbuses
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.qemu_devices.qcontainer module
+---------------------------------------
+
+.. automodule:: virttest.qemu_devices.qcontainer
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.qemu_devices.qdevices module
+-------------------------------------
+
+.. automodule:: virttest.qemu_devices.qdevices
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.qemu_devices.utils module
+----------------------------------
+
+.. automodule:: virttest.qemu_devices.utils
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.qemu_devices
+    :members:
+    :undoc-members:
+    :show-inheritance:

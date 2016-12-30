@@ -1,0 +1,22 @@
+virttest.unittest_utils package
+===============================
+
+Submodules
+----------
+
+virttest.unittest_utils.mock module
+-----------------------------------
+
+.. automodule:: virttest.unittest_utils.mock
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.unittest_utils
+    :members:
+    :undoc-members:
+    :show-inheritance:

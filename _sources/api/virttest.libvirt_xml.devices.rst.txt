@@ -1,0 +1,238 @@
+virttest.libvirt_xml.devices package
+====================================
+
+Submodules
+----------
+
+virttest.libvirt_xml.devices.address module
+-------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.address
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.base module
+----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.base
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.channel module
+-------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.channel
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.character module
+---------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.character
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.console module
+-------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.console
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.controller module
+----------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.controller
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.disk module
+----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.disk
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.emulator module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.emulator
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.filesystem module
+----------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.filesystem
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.graphics module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.graphics
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.hostdev module
+-------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.hostdev
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.hub module
+---------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.hub
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.input module
+-----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.input
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.interface module
+---------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.interface
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.lease module
+-----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.lease
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.librarian module
+---------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.librarian
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.memballoon module
+----------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.memballoon
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.memory module
+------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.memory
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.panic module
+-----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.panic
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.parallel module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.parallel
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.redirdev module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.redirdev
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.rng module
+---------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.rng
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.seclabel module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.seclabel
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.serial module
+------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.serial
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.smartcard module
+---------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.smartcard
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.sound module
+-----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.sound
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.video module
+-----------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.video
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.libvirt_xml.devices.watchdog module
+--------------------------------------------
+
+.. automodule:: virttest.libvirt_xml.devices.watchdog
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.libvirt_xml.devices
+    :members:
+    :undoc-members:
+    :show-inheritance:

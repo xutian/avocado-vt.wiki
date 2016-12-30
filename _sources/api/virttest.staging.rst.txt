@@ -1,0 +1,61 @@
+virttest.staging package
+========================
+
+Subpackages
+-----------
+
+.. toctree::
+
+    virttest.staging.backports
+
+Submodules
+----------
+
+virttest.staging.lv_utils module
+--------------------------------
+
+.. automodule:: virttest.staging.lv_utils
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.service module
+-------------------------------
+
+.. automodule:: virttest.staging.service
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.utils_cgroup module
+------------------------------------
+
+.. automodule:: virttest.staging.utils_cgroup
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.utils_koji module
+----------------------------------
+
+.. automodule:: virttest.staging.utils_koji
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.utils_memory module
+------------------------------------
+
+.. automodule:: virttest.staging.utils_memory
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.staging
+    :members:
+    :undoc-members:
+    :show-inheritance:

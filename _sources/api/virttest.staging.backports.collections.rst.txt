@@ -1,0 +1,38 @@
+virttest.staging.backports.collections package
+==============================================
+
+Submodules
+----------
+
+virttest.staging.backports.collections.OrderedDict module
+---------------------------------------------------------
+
+.. automodule:: virttest.staging.backports.collections.OrderedDict
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.collections.defaultdict module
+---------------------------------------------------------
+
+.. automodule:: virttest.staging.backports.collections.defaultdict
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.collections.namedtuple module
+--------------------------------------------------------
+
+.. automodule:: virttest.staging.backports.collections.namedtuple
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.staging.backports.collections
+    :members:
+    :undoc-members:
+    :show-inheritance:

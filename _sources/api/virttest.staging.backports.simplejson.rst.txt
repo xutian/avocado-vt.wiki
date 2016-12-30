@@ -1,0 +1,54 @@
+virttest.staging.backports.simplejson package
+=============================================
+
+Submodules
+----------
+
+virttest.staging.backports.simplejson.decoder module
+----------------------------------------------------
+
+.. automodule:: virttest.staging.backports.simplejson.decoder
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.simplejson.encoder module
+----------------------------------------------------
+
+.. automodule:: virttest.staging.backports.simplejson.encoder
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.simplejson.ordered_dict module
+---------------------------------------------------------
+
+.. automodule:: virttest.staging.backports.simplejson.ordered_dict
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.simplejson.scanner module
+----------------------------------------------------
+
+.. automodule:: virttest.staging.backports.simplejson.scanner
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.staging.backports.simplejson.tool module
+-------------------------------------------------
+
+.. automodule:: virttest.staging.backports.simplejson.tool
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.staging.backports.simplejson
+    :members:
+    :undoc-members:
+    :show-inheritance:

@@ -1,0 +1,46 @@
+virttest.remote_commander package
+=================================
+
+Submodules
+----------
+
+virttest.remote_commander.messenger module
+------------------------------------------
+
+.. automodule:: virttest.remote_commander.messenger
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.remote_commander.remote_interface module
+-------------------------------------------------
+
+.. automodule:: virttest.remote_commander.remote_interface
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.remote_commander.remote_master module
+----------------------------------------------
+
+.. automodule:: virttest.remote_commander.remote_master
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+virttest.remote_commander.remote_runner module
+----------------------------------------------
+
+.. automodule:: virttest.remote_commander.remote_runner
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+
+Module contents
+---------------
+
+.. automodule:: virttest.remote_commander
+    :members:
+    :undoc-members:
+    :show-inheritance:
